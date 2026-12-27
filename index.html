@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom with Elif | Pharmacienne, créatrice et entrepreneuse</title>
+<meta name="description" content="Elif, pharmacienne, créatrice et entrepreneuse à Strasbourg. Cinq univers, une seule femme, et de l’aide pour faire fleurir tes projets.">
+<!-- À retirer quand Elif a validé la page -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#EADFFC">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="polices/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="maquette">Maquette de proposition</p>
+
+<div class="recit">
+  <div class="scene">
+  <svg class="ailes" viewBox="0 0 1200 520" aria-hidden="true">
+    <defs>
+      <g id="aile">
+        <path d="M600 262C520 190 420 96 268 44C168 10 62 14 34 62C4 116 74 204 188 250C318 302 478 300 600 262Z"/>
+        <path d="M600 270C500 292 366 306 292 356C232 398 254 452 328 462C440 476 544 372 600 270Z"/>
+        <g class="veines">
+          <path d="M600 262C470 178 330 102 60 40M600 262C450 214 270 176 28 92M600 262C440 242 250 232 78 178M600 262C470 268 330 272 188 250"/>
+          <path d="M452 158C430 190 420 214 424 236M352 108C326 142 306 172 306 208M352 180C336 210 336 244 346 268M240 72C206 102 186 128 186 156M238 160C214 184 208 210 220 238M136 58C104 82 92 98 94 118M126 138C104 150 100 168 108 190M508 206C492 226 490 244 496 262"/>
+          <path d="M600 270C500 326 390 366 270 384M600 270C530 356 440 426 318 458M440 344C424 376 424 400 436 426M352 366C334 394 334 420 350 446"/>
+        </g>
+      </g>
+    </defs>
+    <g class="aile"><use href="#aile"/></g>
+    <g class="miroir"><g class="aile"><use href="#aile"/></g></g>
+  </svg>
+  <img class="image-arbre" src="images/arbre.webp" alt="">
+  <canvas id="arbre" role="img" aria-label="Un cerisier en fleurs sur un îlot flottant"></canvas>
+  </div>
+  <section class="accueil">
+  <header class="tete">
+    <a class="marque" href="./">Bloom with Elif</a>
+    <nav aria-label="Menu">
+      <a href="#histoire">Mon histoire</a>
+      <a href="#services">Ce que je fais</a>
+      <a class="souligne" href="#contact">Me contacter</a>
+    </nav>
+  </header>
+  <h1><span>Fais fleurir</span> tes <em>ambitions.</em></h1>
+  <p class="intro">Pour les femmes aux mille ambitions. Je t’aide à simplifier pour construire.</p>
+  <a class="bouton" href="https://calendly.com/elifnur-altinok/appel-avec-elif">Réserver un appel</a>
+  </section>
+  <section class="etape" id="histoire">
+    <div>
+      <img src="images/serment.webp" width="440" height="550" alt="Elif en robe, la main levée, lors de son serment de pharmacienne" loading="lazy">
+      <h2>Mes racines&nbsp;: la pharmacie</h2>
+      <p>Sept ans d’études, un diplôme en 2023, puis l’industrie pharmaceutique. J’y ai appris la rigueur.</p>
+    </div>
+  </section>
+  <section class="etape droite">
+    <div>
+      <img src="images/declic.webp" width="440" height="550" alt="Elif souriante, en gilet rayé, chez elle" loading="lazy">
+      <h2>Le déclic&nbsp;: l’envie de construire</h2>
+      <p>«&nbsp;On peut suivre un parcours logique… et malgré tout sentir qu’on est capable de plus.&nbsp;»</p>
+      <p>Je n’ai pas changé de voie. J’en ai construit une deuxième.</p>
+    </div>
+  </section>
+  <section class="etape">
+    <div>
+      <img src="images/bouquet.webp" width="440" height="550" alt="Elif tient un bouquet de cinq fleurs de couleurs différentes" loading="lazy">
+      <h2>Les fleurs&nbsp;: Bloom</h2>
+      <p>Bloom est né d’un refus&nbsp;: celui de devoir choisir une seule voie.</p>
+    </div>
+  </section>
+</div>
+
+<main>
+  <section class="moi">
+    <div class="presentation">
+      <video src="videos/presentation.mp4" poster="videos/presentation.webp" width="720" height="1280" preload="none" playsinline></video>
+      <button type="button">Écouter Elif <span>36 s</span></button>
+    </div>
+    <div>
+      <h2>Je ne suis pas dispersée, je suis multifacette.</h2>
+      <p>Moi, c’est Elif. Pharmacienne, créatrice et entrepreneuse à Strasbourg. Mes études m’ont donné la rigueur. Mes projets m’ont donné l’audace.</p>
+    </div>
+  </section>
+
+  <section class="univers">
+    <h2>Cinq univers, cinq fleurs</h2>
+    <ul tabindex="0" aria-label="Mes cinq univers">
+      <li><video class="boucle" src="videos/sante.mp4" poster="videos/sante.webp" width="480" height="720" preload="none" muted loop playsinline aria-hidden="true"></video><h3>Santé</h3><p>La science, racontée avec le cœur.</p></li>
+      <li><video class="boucle" src="videos/maison.mp4" poster="videos/maison.webp" width="480" height="720" preload="none" muted loop playsinline aria-hidden="true"></video><h3>Maison</h3><p>Une vie à deux et un quotidien plus simple.</p></li>
+      <li><video class="boucle" src="videos/creation.mp4" poster="videos/creation.webp" width="480" height="720" preload="none" muted loop playsinline aria-hidden="true"></video><h3>Création</h3><p>Un produit qui devient une histoire.</p></li>
+      <li><video class="boucle" src="videos/business.mp4" poster="videos/business.webp" width="480" height="720" preload="none" muted loop playsinline aria-hidden="true"></video><h3>Business</h3><p>Construire ce qui t’appartient.</p></li>
+      <li><video class="boucle" src="videos/coulisses.mp4" poster="videos/coulisses.webp" width="480" height="720" preload="none" muted loop playsinline aria-hidden="true"></video><h3>Coulisses</h3><p>Les doutes, les essais, les pas en avant.</p></li>
+    </ul>
+  </section>
+
+  <section class="exemples">
+    <h2>Un produit, et ça devient une histoire</h2>
+    <a href="https://www.instagram.com/reel/DXchXmgCBB3/"><video class="boucle" src="videos/exemple-maison.mp4" poster="videos/exemple-maison.webp" width="540" height="676" preload="none" muted loop playsinline aria-hidden="true"></video><span>Un lampadaire, une soirée cosy</span></a>
+    <a href="https://www.instagram.com/reel/Dfxljp9JNFE/"><video class="boucle" src="videos/exemple-soin.mp4" poster="videos/exemple-soin.webp" width="540" height="676" preload="none" muted loop playsinline aria-hidden="true"></video><span>Une routine d’hiver, pas à pas</span></a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Ce que je peux faire pour toi</h2>
+    <dl>
+      <div><dt>Branding</dt><dd>Une identité claire, qui te ressemble.</dd></div>
+      <div><dt>Site et SEO</dt><dd>Un site simple à ton nom, construit pour que Google comprenne ton activité.</dd></div>
+      <div><dt>Te lancer dans l’UGC</dt><dd>Structurer ton activité, créer ton portfolio et apprendre à démarcher les marques.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <h2>On en parle&nbsp;?</h2>
+  <p>Raconte-moi ton projet, même s’il n’est encore qu’une idée.</p>
+  <a class="bouton" href="https://calendly.com/elifnur-altinok/appel-avec-elif">Réserver un appel</a>
+  <div class="autres">
+    <a class="lien" href="https://wa.me/33782412500">WhatsApp</a>
+    <a class="lien" href="https://www.instagram.com/elif_atnk/">Instagram</a>
+    <a class="lien" href="mailto:elifnur.altinok@gmail.com">E-mail</a>
+  </div>
+  <div class="pied"><span>Elif Altinok, Strasbourg</span><a href="mentions-legales.html">Mentions légales</a></div>
+</footer>
+<script type="module" src="js/medias.js"></script>
+<script type="module" src="js/arbre.min.js"></script>
+</body>
+</html>
