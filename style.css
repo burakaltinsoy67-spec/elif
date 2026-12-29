@@ -73,6 +73,7 @@ h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.04em;height:2p
 .exemples a{text-decoration:none}
 .exemples video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;background:var(--lilas)}
 .exemples span{display:inline-block;margin-top:14px;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.exemples small{display:block;margin-top:8px;font-size:1rem;line-height:1.35;color:var(--texte)}
 
 /* Services */
 .services{max-width:1360px;margin:auto;padding:clamp(80px,10vw,150px) var(--marge)}
