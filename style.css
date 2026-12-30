@@ -45,7 +45,7 @@ h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.04em;height:2p
 .ailes .miroir{transform:scaleX(-1);transform-origin:600px 0}
 .ailes .veines{fill:none;stroke-width:.8;opacity:.6}
 @keyframes aile{from{transform:scaleX(1) rotate(0)}to{transform:scaleX(.93) rotate(-2.5deg)}}
-.intro{position:absolute;z-index:3;left:var(--marge);bottom:clamp(24px,5vh,52px);max-width:19rem;font-size:1.12rem;line-height:1.45;color:var(--prune)}
+.intro{position:absolute;z-index:3;left:var(--marge);bottom:clamp(24px,5vh,52px);max-width:23rem;font-size:1.12rem;line-height:1.45;color:var(--prune)}
 .accueil>.bouton{position:absolute;z-index:3;right:var(--marge);bottom:clamp(24px,5vh,52px)}
 
 /* Portrait */
@@ -99,7 +99,7 @@ h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.04em;height:2p
   .ailes{width:150vw;top:37%}
   #arbre{--m:78%;-webkit-mask:linear-gradient(#000 var(--m),#0000 calc(var(--m) + 9%));mask:linear-gradient(#000 var(--m),#0000 calc(var(--m) + 9%))}
   .accueil>.bouton{left:var(--marge);right:var(--marge);bottom:20px}
-  .intro{left:0;right:0;margin:auto;bottom:90px;text-align:center;max-width:17rem;font-size:1.06rem}
+  .intro{left:0;right:0;margin:auto;bottom:90px;text-align:center;max-width:20rem;padding:0 8px;font-size:1.06rem}
   .etape,.etape.droite{align-items:flex-end;justify-content:flex-start;padding-bottom:44px}
   .etape>div{width:100%}
   .etape h2{font-size:2.3rem}
